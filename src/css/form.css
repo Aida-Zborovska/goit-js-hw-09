@@ -1,0 +1,60 @@
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  width: 408px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  text-align-last: left;
+  margin-bottom: 8px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  display: block;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+  border-radius: 4px;
+  border: 1px solid #808080;
+  outline: none;
+  &:hover,
+  &:focus {
+    border: 1px solid #000000;
+  }
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 16px;
+  margin-right: auto;
+  cursor: pointer;
+  background: #4e75ff;
+  border: none;
+  color: #fff;
+  &:hover,
+  &:focus {
+    background: #6c8cff;
+  }
+}
