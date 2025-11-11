@@ -1,3 +1,6 @@
+import SimpleLightbox from 'simplelightbox';
+import 'simplelightbox/dist/simple-lightbox.min.css';
+
 const images = [
   {
     preview:
@@ -64,7 +67,7 @@ const images = [
   },
 ];
 
-const gallery = document.querySelector('.gallery');
+const galleryElem = document.querySelector('.gallery');
 
 function imageTemplate(image) {
   return `
@@ -82,3 +85,15 @@ function imageTemplate(image) {
 function imagesTemplate(images) {
   return images.map(imageTemplate).join('');
 }
+
+const markup = imagesTemplate(images);
+galleryElem.innerHTML = markup;
+
+let gallery = new SimpleLightbox('.gallery a', {
+  captions: true,
+  captionsData: 'alt',
+  captionPosition: 'bottom',
+  captionDelay: 250,
+  overlay: true,
+  overlayOpacity: 0.8,
+});
